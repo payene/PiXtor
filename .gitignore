@@ -1,0 +1,50 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pdb
+*.egg-info/
+.eggs/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ---- IDE / Editors ----
+.vscode/
+.idea/
+*.swp
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+compression_log.txt
+
+# ---- Build / Distribution ----
+build/
+dist/
+*.egg
+*.whl
+
+# ---- Video & Media ----
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.npy
+
+# ---- Project Specific ----
+# dossiers de sortie ou tests
+output/
+originals/
+compressed/
+restored/
+test_videos/
